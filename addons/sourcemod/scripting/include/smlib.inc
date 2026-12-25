@@ -3,7 +3,7 @@
 #endif
 #define _smlib_included
 
-#define SMLIB_VERSION "0.9.10"
+#define SMLIB_VERSION "0.9.11"
 
 #include <smlib/general>
 
